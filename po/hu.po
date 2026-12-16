@@ -1,0 +1,645 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-calendar\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-20 18:46+0800\n"
+"PO-Revision-Date: 2026-11-20 18:46+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/calendarmodel.cpp
+msgid "Personal"
+msgstr "Személyes"
+
+#: src/calendarmodel.cpp
+msgid "Undo New Event"
+msgstr "Új esemény visszavonása"
+
+#: src/calendarmodel.cpp
+msgid "Undo Edit"
+msgstr "Szerkesztés visszavonása"
+
+#: src/calendarmodel.cpp
+msgid "Undo Delete"
+msgstr "Törlés visszavonása"
+
+#: src/calendarmodel.cpp
+msgid "Undo Move"
+msgstr "Áthelyezés visszavonása"
+
+#: src/reminderservice.cpp
+msgid "Today, all day"
+msgstr "Ma, egész nap"
+
+#: src/reminderservice.cpp
+msgid "Tomorrow, all day"
+msgstr "Holnap, egész nap"
+
+#. TRANSLATORS: a time range, such as "9:00 – 10:00".
+#: src/reminderservice.cpp src/ui/eventviews.cpp src/ui/timegridview.cpp
+#, python-brace-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: src/reminderservice.cpp
+#, python-brace-format
+msgid "Tomorrow, {time}"
+msgstr "Holnap, {time}"
+
+#. TRANSLATORS: a reminder's date and time, such as "Wednesday, 7 October, 9:00 – 10:00".
+#: src/reminderservice.cpp
+#, python-brace-format
+msgid "{date}, {time}"
+msgstr "{date}, {time}"
+
+#: src/reminderservice.cpp
+#, python-brace-format
+msgid "Snooze {n} Minute"
+msgid_plural "Snooze {n} Minutes"
+msgstr[0] "Szundi ({n} perc)"
+msgstr[1] "Szundi ({n} perc)"
+
+#: src/reminderservice.cpp src/ui/calendarwindow.cpp src/ui/eventdialog.cpp
+#: src/ui/eventviews.cpp src/ui/searchresults.cpp
+msgid "New Event"
+msgstr "Új esemény"
+
+#: src/subscriptions.cpp
+msgid "The calendar could not be reached."
+msgstr "A naptár nem érhető el."
+
+#: src/subscriptions.cpp
+#, python-brace-format
+msgid "The server answered with error {status}."
+msgstr "A kiszolgáló a következő hibával válaszolt: {status}."
+
+#: src/subscriptions.cpp
+msgid "There is no calendar at this address."
+msgstr "Ezen a címen nem található naptár."
+
+#: src/subscriptions.cpp src/ui/dialogs.cpp
+msgid "This is not a web address."
+msgstr "Ez nem érvényes webcím."
+
+#: src/subscriptions.cpp
+msgid "The calendar could not be read."
+msgstr "A naptár nem olvasható."
+
+#: src/subscriptions.cpp
+msgid "The calendar could not be saved."
+msgstr "A naptár nem menthető."
+
+#: src/subscriptions.cpp
+msgid "This calendar is not a subscription."
+msgstr "Ez a naptár nem feliratkozás."
+
+#: src/ui/calendarwindow.cpp src/ui/eventdialog.cpp cutefish-calendar.desktop
+msgid "Calendar"
+msgstr "Naptár"
+
+#: src/ui/calendarwindow.cpp
+msgid "Save changes to this repeating event?"
+msgstr "Menti az ismétlődő esemény módosításait?"
+
+#: src/ui/calendarwindow.cpp
+msgid "The new repeat applies to this and the following events."
+msgstr "Az új ismétlődés erre és a későbbi eseményekre is vonatkozik."
+
+#: src/ui/calendarwindow.cpp
+msgid "Change only this event, or this and the events after it?"
+msgstr "Csak ezt az eseményt módosítja, vagy ezt és az utána következőket is?"
+
+#: src/ui/calendarwindow.cpp
+msgid "Only This Event"
+msgstr "Csak ezt az eseményt"
+
+#: src/ui/calendarwindow.cpp
+msgid "All Events"
+msgstr "Minden eseményt"
+
+#: src/ui/calendarwindow.cpp
+msgid "All Future Events"
+msgstr "Minden jövőbeli eseményt"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "“{title}” deleted"
+msgstr "„{title}” törölve"
+
+#: src/ui/calendarwindow.cpp
+msgid "Undo"
+msgstr "Visszavonás"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "Delete “{title}”?"
+msgstr "Törli a(z) „{title}” eseményt?"
+
+#: src/ui/calendarwindow.cpp
+msgid "This is a repeating event."
+msgstr "Ez egy ismétlődő esemény."
+
+#: src/ui/calendarwindow.cpp
+msgid "Move this repeating event?"
+msgstr "Áthelyezi ezt az ismétlődő eseményt?"
+
+#: src/ui/calendarwindow.cpp
+msgid "Move only this event, or this and the events after it?"
+msgstr "Csak ezt az eseményt helyezi át, vagy ezt és az utána következőket is?"
+
+#: src/ui/calendarwindow.cpp
+msgid "Show Details…"
+msgstr "Részletek megjelenítése…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Edit…"
+msgstr "Szerkesztés…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/ui/calendarwindow.cpp
+msgid "New All-Day Event"
+msgstr "Új egész napos esemény"
+
+#: src/ui/calendarwindow.cpp
+msgid "Refresh"
+msgstr "Frissítés"
+
+#: src/ui/calendarwindow.cpp
+msgid "Export…"
+msgstr "Exportálás…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Unsubscribe…"
+msgstr "Leiratkozás…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Delete…"
+msgstr "Törlés…"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "Subscribed to “{name}”"
+msgstr "Feliratkozva erre: „{name}”"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "“{name}” could not be refreshed. {error}"
+msgstr "A(z) „{name}” naptár frissítése sikertelen. {error}"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "Unsubscribe from “{name}”?"
+msgstr "Leiratkozik a(z) „{name}” naptárról?"
+
+#: src/ui/calendarwindow.cpp
+msgid "Its events are removed from this computer."
+msgstr "Az eseményei eltávolításra kerülnek erről a számítógépről."
+
+#: src/ui/calendarwindow.cpp
+msgid "Unsubscribe"
+msgstr "Leiratkozás"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "Delete “{name}”?"
+msgstr "Törli a(z) „{name}” naptárat?"
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "Its event is moved to the trash."
+msgid_plural "Its {n} events are moved to the trash."
+msgstr[0] "A benne lévő esemény a Kukába kerül."
+msgstr[1] "A benne lévő {n} esemény a Kukába kerül."
+
+#: src/ui/calendarwindow.cpp
+msgid "Export"
+msgstr "Exportálás"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/ui/calendarwindow.cpp
+msgid "Calendar files (*.ics)"
+msgstr "Naptárfájlok (*.ics)"
+
+#: src/ui/calendarwindow.cpp
+msgid "The calendar could not be exported."
+msgstr "A naptár nem exportálható."
+
+#: src/ui/calendarwindow.cpp
+msgid "No events could be read from the file."
+msgstr "Nem sikerült eseményeket kiolvasni a fájlból."
+
+#: src/ui/calendarwindow.cpp
+#, python-brace-format
+msgid "{n} event imported"
+msgid_plural "{n} events imported"
+msgstr[0] "{n} esemény importálva"
+msgstr[1] "{n} esemény importálva"
+
+#: src/ui/calendarwindow.cpp src/ui/dialogs.cpp
+msgid "Import"
+msgstr "Importálás"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/ui/calendarwindow.cpp
+msgid "All files (*)"
+msgstr "Minden fájl (*)"
+
+#: src/ui/calendarwindow.cpp
+msgid "Keeps track of your events."
+msgstr "Események és teendők nyilvántartása."
+
+#: src/ui/calendarwindow.cpp
+msgid "About Calendar"
+msgstr "A Naptár névjegye"
+
+#: src/ui/calendarwindow.cpp
+msgid "Settings…"
+msgstr "Beállítások…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Hide Calendar"
+msgstr "A Naptár elrejtése"
+
+#: src/ui/calendarwindow.cpp
+msgid "Quit Calendar"
+msgstr "Kilépés a Naptárból"
+
+#: src/ui/calendarwindow.cpp
+msgid "File"
+msgstr "Fájl"
+
+#: src/ui/calendarwindow.cpp
+msgid "New Calendar…"
+msgstr "Új naptár…"
+
+#: src/ui/calendarwindow.cpp
+msgid "New Subscription…"
+msgstr "Új feliratkozás…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Import…"
+msgstr "Importálás…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: src/ui/calendarwindow.cpp
+msgid "Edit Event…"
+msgstr "Esemény szerkesztése…"
+
+#: src/ui/calendarwindow.cpp
+msgid "Find"
+msgstr "Keresés"
+
+#: src/ui/calendarwindow.cpp
+msgid "View"
+msgstr "Nézet"
+
+#: src/ui/calendarwindow.cpp src/ui/headerbar.cpp
+msgid "Day"
+msgstr "Nap"
+
+#: src/ui/calendarwindow.cpp src/ui/headerbar.cpp
+msgid "Week"
+msgstr "Hét"
+
+#: src/ui/calendarwindow.cpp src/ui/headerbar.cpp
+msgid "Month"
+msgstr "Hónap"
+
+#: src/ui/calendarwindow.cpp src/ui/headerbar.cpp
+msgid "Year"
+msgstr "Év"
+
+#: src/ui/calendarwindow.cpp
+msgid "Hide Sidebar"
+msgstr "Oldalsáv elrejtése"
+
+#: src/ui/calendarwindow.cpp
+msgid "Go to Today"
+msgstr "Ugrás a mai napra"
+
+#: src/ui/calendarwindow.cpp
+msgid "Previous"
+msgstr "Előző"
+
+#: src/ui/calendarwindow.cpp
+msgid "Next"
+msgstr "Következő"
+
+#: src/ui/calendarwindow.cpp
+msgid "Show Sidebar"
+msgstr "Oldalsáv megjelenítése"
+
+#: src/ui/calendarwindow.cpp
+msgid "Window"
+msgstr "Ablak"
+
+#: src/ui/calendarwindow.cpp
+msgid "Minimize"
+msgstr "Minimalizálás"
+
+#: src/ui/calendarwindow.cpp
+msgid "Zoom"
+msgstr "Maximalizálás"
+
+#: src/ui/dialogs.cpp
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/ui/dialogs.cpp
+msgid "Edit Calendar"
+msgstr "Naptár szerkesztése"
+
+#: src/ui/dialogs.cpp
+msgid "New Calendar"
+msgstr "Új naptár"
+
+#: src/ui/dialogs.cpp
+msgid "Name"
+msgstr "Név"
+
+#: src/ui/dialogs.cpp src/ui/eventdialog.cpp
+msgid "Save"
+msgstr "Mentés"
+
+#: src/ui/dialogs.cpp
+msgid "Create"
+msgstr "Létrehozás"
+
+#: src/ui/dialogs.cpp
+msgid "Public Holidays"
+msgstr "Munkaszüneti napok"
+
+#: src/ui/dialogs.cpp
+msgid "New Subscription"
+msgstr "Új feliratkozás"
+
+#: src/ui/dialogs.cpp
+msgid "A calendar published on the web, such as public holidays. It is kept up to date and cannot be edited."
+msgstr "A weben közzétett naptár, például ünnepnapok. Automatikusan frissül, és nem szerkeszthető."
+
+#: src/ui/dialogs.cpp
+msgid "webcal:// or https:// address"
+msgstr "webcal:// vagy https:// cím"
+
+#: src/ui/dialogs.cpp
+msgid "Subscribe"
+msgstr "Feliratkozás"
+
+#: src/ui/dialogs.cpp
+msgid "Subscribing…"
+msgstr "Feliratkozás…"
+
+#: src/ui/dialogs.cpp
+msgid "Import Events"
+msgstr "Események importálása"
+
+#: src/ui/dialogs.cpp
+#, python-brace-format
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fájl"
+msgstr[1] "{n} fájl"
+
+#: src/ui/dialogs.cpp
+msgid "Add to"
+msgstr "Hozzáadás ide"
+
+#: src/ui/dialogs.cpp
+msgid "Settings"
+msgstr "Beállítások"
+
+#: src/ui/dialogs.cpp
+msgid "System Default"
+msgstr "Rendszer alapértelmezése"
+
+#: src/ui/dialogs.cpp
+msgid "Week Starts On"
+msgstr "A hét első napja"
+
+#: src/ui/dialogs.cpp
+msgid "Show Week Numbers"
+msgstr "Hetek számának megjelenítése"
+
+#: src/ui/eventdialog.cpp
+msgid "Event"
+msgstr "Esemény"
+
+#: src/ui/eventdialog.cpp
+msgid "Edit Event"
+msgstr "Esemény szerkesztése"
+
+#: src/ui/eventdialog.cpp
+msgid "Title"
+msgstr "Cím"
+
+#: src/ui/eventdialog.cpp
+msgid "Location"
+msgstr "Helyszín"
+
+#: src/ui/eventdialog.cpp
+msgid "All Day"
+msgstr "Egész nap"
+
+#: src/ui/eventdialog.cpp
+msgid "Starts"
+msgstr "Kezdés"
+
+#: src/ui/eventdialog.cpp
+msgid "Ends"
+msgstr "Befejezés"
+
+#: src/ui/eventdialog.cpp
+msgid "The event ends before it starts."
+msgstr "Az esemény a kezdete előtt ér véget."
+
+#: src/ui/eventdialog.cpp
+msgid "Never"
+msgstr "Soha"
+
+#: src/ui/eventdialog.cpp
+msgid "Every Day"
+msgstr "Minden nap"
+
+#: src/ui/eventdialog.cpp
+msgid "Every Weekday"
+msgstr "Minden hétköznap"
+
+#: src/ui/eventdialog.cpp
+msgid "Every Week"
+msgstr "Minden héten"
+
+#: src/ui/eventdialog.cpp
+msgid "Every Month"
+msgstr "Minden hónapban"
+
+#: src/ui/eventdialog.cpp
+msgid "Every Year"
+msgstr "Minden évben"
+
+#: src/ui/eventdialog.cpp
+msgid "Custom"
+msgstr "Egyéni"
+
+#: src/ui/eventdialog.cpp
+msgid "Repeat"
+msgstr "Ismétlés"
+
+#: src/ui/eventdialog.cpp
+msgid "End Repeat"
+msgstr "Ismétlés vége"
+
+#: src/ui/eventdialog.cpp
+msgid "On Date"
+msgstr "Adott napon"
+
+#. TRANSLATORS: as in "After 3 times".
+#: src/ui/eventdialog.cpp
+msgid "After"
+msgstr "Ennyi után"
+
+#: src/ui/eventdialog.cpp
+msgid "Alert"
+msgstr "Értesítés"
+
+#: src/ui/eventdialog.cpp
+msgid "Notes"
+msgstr "Jegyzetek"
+
+#: src/ui/eventdialog.cpp
+msgid "Delete Event"
+msgstr "Esemény törlése"
+
+#: src/ui/eventdialog.cpp
+msgid "Add"
+msgstr "Hozzáadás"
+
+#: src/ui/eventdialog.cpp
+msgid "None"
+msgstr "Nincs"
+
+#: src/ui/eventdialog.cpp
+msgid "On the Day (9:00)"
+msgstr "Az esemény napján (9:00)"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Day Before (9:00)"
+msgid_plural "{n} Days Before (9:00)"
+msgstr[0] "{n} nappal korábban (9:00)"
+msgstr[1] "{n} nappal korábban (9:00)"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Week Before (9:00)"
+msgid_plural "{n} Weeks Before (9:00)"
+msgstr[0] "{n} héttel korábban (9:00)"
+msgstr[1] "{n} héttel korábban (9:00)"
+
+#: src/ui/eventdialog.cpp
+msgid "At Time of Event"
+msgstr "Az esemény időpontjában"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Minute Before"
+msgid_plural "{n} Minutes Before"
+msgstr[0] "{n} perccel korábban"
+msgstr[1] "{n} perccel korábban"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Hour Before"
+msgid_plural "{n} Hours Before"
+msgstr[0] "{n} órával korábban"
+msgstr[1] "{n} órával korábban"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Day Before"
+msgid_plural "{n} Days Before"
+msgstr[0] "{n} nappal korábban"
+msgstr[1] "{n} nappal korábban"
+
+#: src/ui/eventdialog.cpp
+#, python-brace-format
+msgid "{n} Week Before"
+msgid_plural "{n} Weeks Before"
+msgstr[0] "{n} héttel korábban"
+msgstr[1] "{n} héttel korábban"
+
+#. TRANSLATORS: after "After" and a number field, as in "After 3 times".
+#: src/ui/eventdialog.cpp
+msgid "time"
+msgid_plural "times"
+msgstr[0] "alkalom"
+msgstr[1] "alkalom"
+
+#. TRANSLATORS: the events of a day that do not fit in it, as in "3 more".
+#: src/ui/eventviews.cpp
+#, python-brace-format
+msgid "{n} more"
+msgid_plural "{n} more"
+msgstr[0] "{n} további"
+msgstr[1] "{n} további"
+
+#. TRANSLATORS: an event that began on an earlier day, such as "until 10:00".
+#: src/ui/eventviews.cpp
+#, python-brace-format
+msgid "until {time}"
+msgstr "{time}-ig"
+
+#: src/ui/headerbar.cpp
+msgid "Search events"
+msgstr "Események keresése"
+
+#: src/ui/headerbar.cpp src/ui/searchresults.cpp
+msgid "Today"
+msgstr "Ma"
+
+#: src/ui/searchresults.cpp
+msgid "All day"
+msgstr "Egész nap"
+
+#: src/ui/searchresults.cpp
+msgid "Tomorrow"
+msgstr "Holnap"
+
+#: src/ui/searchresults.cpp
+msgid "No Events Found"
+msgstr "Nincs találat"
+
+#: src/ui/sidebar.cpp
+msgid "Calendars"
+msgstr "Naptárak"
+
+#: src/ui/sidebar.cpp
+msgid "Subscriptions"
+msgstr "Feliratkozások"
+
+#. TRANSLATORS: the label of the all-day row in the day and week views, in a narrow column beside it.
+#: src/ui/timegridview.cpp
+msgid "all-day"
+msgstr "egész nap"
+
+#: cutefish-calendar.desktop
+msgid "Keep track of events and appointments"
+msgstr "Események és találkozók nyilvántartása"
+
+#: cutefish-calendar.desktop
+msgid "Events;Appointments;Schedule;Date;"
+msgstr "Események;Találkozók;Időbeosztás;Dátum;"
+
+#: cutefish-calendar-reminders.desktop
+msgid "Calendar Reminders"
+msgstr "Naptár-emlékeztetők"
